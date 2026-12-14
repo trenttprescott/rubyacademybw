@@ -1,0 +1,14 @@
+{
+  "name": "Ruby Academy Botswana",
+  "short_name": "Ruby BW",
+  "description": "Ruby Academy Botswana — Arise and Shine. Reception A to Standard 2. Teacher teaches, Ruby helps study.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FFF6FF",
+  "theme_color": "#7C5CFF",
+  "icons": [
+    { "src": "img/ruby-logo.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "img/ruby-logo.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "img/ruby-logo.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
